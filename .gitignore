@@ -1,0 +1,54 @@
+# 데이터 폴더 전체 (CSV, JSONL 등 용량 큰 파일들)
+data/
+
+# 주가 데이터 파일
+*.csv
+
+# Parquet 형식 데이터 파일
+*.parquet
+
+# 호가 데이터 파일
+*.jsonl
+
+# PyTorch 학습된 모델 파일
+*.pt
+
+# Pickle 형식 저장 파일
+*.pkl
+
+# 학습 산출물 / 결과물 폴더 (모델 가중치, 예측, 로그 등 — 코드 실행 시 재생성)
+# 어느 컴포넌트(cnn/lstm/xgboost/...) 아래에 있든 무시
+models/
+output/
+outputs/
+logs/
+_attic/
+# 단, cnn/src/models/ 는 '모델 코드' 폴더라 추적 (산출물 아님)
+!cnn/src/models/
+!cnn/src/models/**
+
+# 파이썬 자동 생성 임시 캐시 폴더
+__pycache__/
+
+# 가상환경 폴더
+.venv/
+
+# API 키, 토큰 등 민감한 정보
+.env
+
+# macOS 자동 생성 파일
+.DS_Store
+
+# Claude Code 설정 폴더
+.claude/
+
+# 예외: 실험 재현에 필요한 종목 리스트(입력 구성 파일)는 추적
+# (data/ 와 *.csv 무시 규칙을 뚫기 위해 상위 경로부터 차례로 열어줌)
+!data/
+data/*
+!data/raw/
+data/raw/*
+!data/raw/used_tickers.csv
+
+# 예외: 팀원(lstm) 입력 구성 파일 — *.csv 무시 규칙을 뚫고 추적
+!tickers_with_sector.csv
