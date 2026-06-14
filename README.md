@@ -115,7 +115,7 @@ flowchart TD
 | 항목 | 내용 |
 |---|---|
 | 유니버스 | 한국 주식 약 **230 종목** (KOSPI/KOSDAQ, `data/raw/used_tickers.csv`에 종목코드·종목명·시장·섹터) |
-| 기간 | OHLCV 원본 1999~2026, **walk-forward 평가구간 2018~2025**(+2026 부분연도) |
+| 기간 | OHLCV 원본 1999-2026, **walk-forward 평가구간 2018~2025**(+2026 부분연도) |
 | 원시 입력 | 종목별 일봉 parquet: `data/raw/stocks/<종목코드>.parquet` — 컬럼 `dt, open, high, low, close, volume` (수정주가 가정) |
 | 라벨 | `data/processed/labels/<종목코드>.parquet` — `B_outcome`(±1/0), `B_return`(실현수익률), `B_holding_days` |
 
